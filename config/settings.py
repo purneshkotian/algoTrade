@@ -1,0 +1,12 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_ROOT / "data"
+NOTEBOOKS_DIR = PROJECT_ROOT / "notebooks"
+
+DEFAULT_TICKER = "AAPL"
+DEFAULT_START_DATE = "2020-01-01"
+DEFAULT_END_DATE = "2025-12-31"
+
+INITIAL_CAPITAL = 100_000
+RISK_FREE_RATE = 0.05

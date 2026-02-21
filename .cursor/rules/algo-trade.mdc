@@ -1,0 +1,41 @@
+---
+description: Algo trading learning project context and conventions
+globs:
+alwaysApply: true
+---
+
+# Algo Trading Learning Project
+
+## Project Overview
+This is a structured learning project for algorithmic trading. The user knows Python and basic finance, and is progressively building knowledge from data fetching through strategy development to risk management.
+
+## Project Structure
+- `src/data/` — Data fetching utilities (Yahoo Finance via yfinance)
+- `src/indicators/` — Technical indicator implementations (SMA, EMA, RSI, MACD, Bollinger Bands, ATR)
+- `src/strategies/` — Trading strategy signal generators
+- `src/backtest/` — Backtesting engine and performance metrics
+- `config/` — Project settings and constants
+- `notebooks/` — Progressive Jupyter lessons (01 through 05)
+
+## Conventions
+- All price data uses pandas DataFrames with DatetimeIndex
+- OHLCV format: columns are Open, High, Low, Close, Volume
+- Signals DataFrames have a `position` column: 1 = enter long, -1 = exit, 0 = hold
+- Default initial capital: $100,000
+- Use yfinance for market data
+
+## Teaching Style
+When the user asks questions:
+- Explain concepts with practical code examples
+- Always relate back to real trading implications
+- Warn about common pitfalls (overfitting, lookahead bias, survivorship bias)
+- Suggest exercises to reinforce learning
+- Use visualizations wherever possible
+
+## Current Learning Phase
+The user has 5 lesson notebooks to work through:
+1. Data Fetching & Exploration
+2. Technical Indicators
+3. Backtesting Basics
+4. Strategy Optimization
+5. Risk Management
